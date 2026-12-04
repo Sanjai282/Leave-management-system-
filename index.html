@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leave Management System</title>
+</head>
+<body>
+    <header>
+        <h1>Leave Management System</h1>
+    </header>
+    <main>
+        <form class="leave-form">
+            <h2>Apply for Leave</h2>
+            <label for="leave-type">Leave Type:</label>
+            <select id="leave-type" name="leave-type">
+                <option value="annual">Annual Leave</option>
+                <option value="sick">Sick Leave</option>
+                <option value="maternity">Maternity Leave</option>
+            </select>
+
+            <label for="start-date">Start Date:</label>
+            <input type="date" id="start-date" name="start-date">
+
+            <label for="end-date">End Date:</label>
+            <input type="date" id="end-date" name="end-date">
+
+            <label for="reason">Reason for Leave:</label>
+            <textarea id="reason" name="reason" rows="4"></textarea>
+
+            <button type="submit">Submit Application</button>
+        </form>
+    </main>
+</body>
+</html>
